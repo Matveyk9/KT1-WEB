@@ -1,0 +1,5 @@
+node_modules
+logs/auth.log
+coverage
+.env
+tests/tmp-auth.log
